@@ -58,6 +58,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | [Coworkers](../menu/coworkers/README.md) | Menu | See where your coworkers are, and control whether your own position is shared. |
 | [Create an Intervention](../intervention/create-an-intervention/README.md) | Intervention | Create a new intervention on the spot, from the Intervention page. |
 | [Create an Intervention for a Site](../customer-directory/create-an-intervention-for-a-site.md) | Customer Directory | Create a new intervention for the site that you are viewing. |
+| [Create an Intervention from the Calendar](../intervention/create-an-intervention/from-the-calendar.md) | Intervention | Create an intervention from the calendar, from the intervention menu or from a customer, and choose a nearby site or a lead. |
 | [Customer Directory](../customer-directory/README.md) | Field user guide | Find your customers' sites, check their details and act on them from the field. |
 | [Customized Appointment Button Labels](../intervention/customized-button-labels.md) | Intervention | Read the buttons of an intervention with the labels that your company chose, in your language. |
 

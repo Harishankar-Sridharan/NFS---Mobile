@@ -12,6 +12,7 @@ This section covers:
 
 | Topic | Description |
 | ----- | ----------- |
+| [Create an Intervention from the Calendar](from-the-calendar.md) | Create an intervention from the calendar, choosing a nearby site or a lead. |
 | [Choose the Site](choose-the-site.md) | Change the site of the new intervention. |
 | [Intervene Now](intervene-now.md) | Fill in the intervention and start it immediately. |
 | [Request a Slot](request-a-slot.md) | Ask the system to find the best slot for a new intervention. |
@@ -30,6 +31,8 @@ This section covers:
 4. The **Create an intervention** page opens.
 
 To close the **Menu** without choosing an option, tap the blue cross.
+
+You can also start from the options of the calendar. See [Create an Intervention from the Calendar](from-the-calendar.md).
 
 ## Read the Create an intervention page
 

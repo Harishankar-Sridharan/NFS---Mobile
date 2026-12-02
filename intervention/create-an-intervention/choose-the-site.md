@@ -29,6 +29,8 @@ The **Create an intervention** page displays the new site in **Selected site**.
 
 <figure><img src="../../.gitbook/assets/nfs-mobile-intervention-create-site-selected.png" alt="New site selected" width="300"><figcaption><p>New site selected</p></figcaption></figure>
 
+To choose a site that is near you, or a lead, see [Create an Intervention from the Calendar](from-the-calendar.md).
+
 ## Read the list of sites
 
 For each site, the list shows:
@@ -49,4 +51,5 @@ Use the buttons at the right of the screen to work with the list:
 ## Related topics
 
 * [Create an Intervention](README.md)
+* [Create an Intervention from the Calendar](from-the-calendar.md)
 * [Intervene Now](intervene-now.md)

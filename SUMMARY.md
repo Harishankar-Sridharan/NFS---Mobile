@@ -67,6 +67,7 @@
     * [Restart an Abandoned Intervention](intervention/restart-an-abandoned-intervention.md)
     * [Customized Appointment Button Labels](intervention/customized-button-labels.md)
   * [Create an Intervention](intervention/create-an-intervention/README.md)
+    * [Create an Intervention from the Calendar](intervention/create-an-intervention/from-the-calendar.md)
     * [Choose the Site](intervention/create-an-intervention/choose-the-site.md)
     * [Intervene Now](intervention/create-an-intervention/intervene-now.md)
     * [Request a Slot](intervention/create-an-intervention/request-a-slot.md)

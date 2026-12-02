@@ -111,6 +111,7 @@ See also [Intervention](intervention/README.md) and [Run an Intervention](interv
 | Start an abandoned intervention again | [Restart an Abandoned Intervention](intervention/restart-an-abandoned-intervention.md) |
 | Read the buttons with my company's labels | [Customized Appointment Button Labels](intervention/customized-button-labels.md) |
 | Create an intervention on the spot | [Create an Intervention](intervention/create-an-intervention/README.md), with [Choose the Site](intervention/create-an-intervention/choose-the-site.md), [Intervene Now](intervention/create-an-intervention/intervene-now.md) and [Request a Slot](intervention/create-an-intervention/request-a-slot.md) |
+| Create an intervention from my calendar, for a nearby site or a lead | [Create an Intervention from the Calendar](intervention/create-an-intervention/from-the-calendar.md) |
 | Move an intervention to another date | [Reschedule an Intervention](intervention/reschedule-an-intervention.md) |
 
 ### Fill in reports, photos and documents
