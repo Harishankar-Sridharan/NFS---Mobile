@@ -190,6 +190,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | [Scan the Mandatory Serial Numbers](../intervention/mandatory-serial-number.md) | Intervention | Scan the serial number of each item that your company marks as mandatory, before you finish the intervention. |
 | [Search Around Settings](../configuration/search-around-settings.md) | Mobile Configuration | Set the limits of the search around a position. |
 | [See Extra Fields in the Agenda](../main-actions/extra-fields-in-the-agenda.md) | Main Actions | See the extra fields of an appointment, such as dates and quantities, directly in the agenda. |
+| [See Overlapping Interventions](../main-actions/overlapping-interventions.md) | Main Actions | See how many interventions overlap in the week and day views of the calendar, and open each one from a list. |
 | [See Your Unavailabilities in the Agenda](../menu/unavailabilities/see-unavailabilities-in-the-agenda.md) | Menu | Find your unavailabilities, and your interventions, for the past days that you can display. |
 | [Send the App Logs](../main-actions/send-app-logs.md) | Main Actions | Send the log file of the app to the back office, so that your support team can find the cause of a problem. |
 | [Send Your Location Logs](../main-actions/send-location-logs.md) | Main Actions | Send the file that records how your position was tracked, so that your support team can diagnose a problem. |

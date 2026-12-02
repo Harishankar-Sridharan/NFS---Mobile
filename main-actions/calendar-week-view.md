@@ -43,6 +43,10 @@ A tap on a card no longer opens the intervention. Press the card for a long time
 
 <figure><img src="../.gitbook/assets/nfs-mobile-weekview-quick-actions.png" alt="Quick actions" width="300"><figcaption><p>Quick actions of an intervention</p></figcaption></figure>
 
+## See overlapping interventions
+
+When several interventions have the same time, a number shows how many overlap. See [See Overlapping Interventions](overlapping-interventions.md).
+
 ## Go to a day
 
 1. Tap a day at the top of a column, for example **T 19**.

@@ -19,6 +19,7 @@
     * [Calendar Map Marker Colors](main-actions/calendar-map-marker-colors.md)
     * [Clustered Markers on the Maps](main-actions/map-clustering.md)
     * [Week View of the Calendar](main-actions/calendar-week-view.md)
+    * [See Overlapping Interventions](main-actions/overlapping-interventions.md)
     * [See Extra Fields in the Agenda](main-actions/extra-fields-in-the-agenda.md)
     * [Grouped Interventions](main-actions/grouped-interventions.md)
     * [Hotel Nights in the Calendar](main-actions/calendar-hotel-nights.md)

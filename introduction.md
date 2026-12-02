@@ -71,6 +71,7 @@ See also [Main Actions](main-actions/README.md).
 | Return to the day that I was viewing | [Agenda Position and Saved Day](main-actions/calendar-agenda-position.md) |
 | Read the status of an intervention on the map | [Calendar Map Marker Colors](main-actions/calendar-map-marker-colors.md) |
 | Read five days at once in my agenda | [Week View of the Calendar](main-actions/calendar-week-view.md) |
+| See interventions that overlap in my agenda | [See Overlapping Interventions](main-actions/overlapping-interventions.md) |
 | See extra fields on the interventions of my agenda | [See Extra Fields in the Agenda](main-actions/extra-fields-in-the-agenda.md) |
 | Read a crowded map | [Clustered Markers on the Maps](main-actions/map-clustering.md) |
 | Work on several interventions of the same customer | [Grouped Interventions](main-actions/grouped-interventions.md) |

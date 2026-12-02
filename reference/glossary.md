@@ -68,6 +68,7 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Offline** | Without a network. The app keeps your work and sends it when the network is back. See [Fill In Survey Forms Offline](../intervention/fill-in-forms-offline.md). |
 | **Ongoing interventions** | The list of the interventions that you started. You open it from the **In progress** tab of the dashboard. See [View Your Ongoing Interventions](../main-actions/view-ongoing-interventions.md). |
 | **Optical code** | The barcode or the QR code of a scan task. See [Scan a Task Code](../intervention/scan-a-task-code.md). |
+| **Overlapping interventions** | Interventions that have the same time range in the calendar. A number shows how many overlap, and a list opens each one. See [See Overlapping Interventions](../main-actions/overlapping-interventions.md). |
 | **Past days** | The days before today that the calendar can display, up to the limit that your administrator sets. See [See Your Unavailabilities in the Agenda](../menu/unavailabilities/see-unavailabilities-in-the-agenda.md). |
 | **Draw on a photo** | Add lines, shapes, arrows or text, in the color that you choose, on a photo of an intervention. See [Draw on a Photo](../intervention/draw-on-a-photo.md). |
 | **Photo** | A picture that you add to an intervention or to a site. See [Add Photos and Remarks](../intervention/photos-and-remarks.md), [Draw on a Photo](../intervention/draw-on-a-photo.md) and [Add Photos to a Site](../customer-directory/add-photos-to-a-site.md). |
