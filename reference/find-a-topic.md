@@ -142,6 +142,8 @@ This page lists all the topics of the guide, with the section where each one is 
 | [Messages and Troubleshooting](../reference/messages-and-troubleshooting.md) | Reference | Find what a message of the app means and what to do about it. |
 | [Mission Travel Setup](../configuration/mission-travel-setup.md) | Mobile Configuration | Turn on the recording of the travel to an intervention, so that field users see the Start travel button. |
 | [Mobile Configuration](../configuration/README.md) | Administrator guide | Configure NFS Mobile from the back office. |
+| [Move an Intervention](../main-actions/move-an-intervention.md) | Main Actions | Move an intervention to another date and time, and force it or ignore it when it is refused. |
+| [Move Intervention Setup](../configuration/move-intervention-setup.md) | Mobile Configuration | Allow field users to move an intervention and show the reasons when a move is refused. |
 
 ## O
 

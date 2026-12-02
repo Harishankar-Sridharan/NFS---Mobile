@@ -78,6 +78,7 @@ See also [Main Actions](main-actions/README.md).
 | See my hotel nights | [Hotel Nights in the Calendar](main-actions/calendar-hotel-nights.md) |
 | Open an intervention by scanning its code | [Open an Intervention with a Scan](main-actions/open-an-intervention-with-a-scan.md) |
 | Swap two interventions of my agenda | [Swap Two Interventions](main-actions/swap-interventions.md) |
+| Move an intervention to another date and time | [Move an Intervention](main-actions/move-an-intervention.md) |
 | Get the next intervention suggested when I am near it | [Get Suggested Interventions Near You](main-actions/suggested-interventions.md) |
 | Call the contact or get directions in one move | [Quick Actions on an Intervention](main-actions/long-press-an-intervention.md) |
 
@@ -211,6 +212,7 @@ See also [Mobile Configuration](configuration/README.md).
 | Choose which extra fields appear on the agenda | [Agenda Handling Setup](configuration/agenda-handling-setup.md), in [Planning and Unavailability Settings](configuration/planning-and-unavailability-settings.md) |
 | Assign a hotel and show the rests | [Hotel Nights Setup](configuration/hotel-nights-setup.md), in [Planning and Unavailability Settings](configuration/planning-and-unavailability-settings.md) |
 | Allow users to swap two interventions | [Swap Setup](configuration/swap-interventions-setup.md) |
+| Allow users to move an intervention and force a refused move | [Move Intervention Setup](configuration/move-intervention-setup.md), in [Planning and Unavailability Settings](configuration/planning-and-unavailability-settings.md) |
 | Let the app suggest the next intervention near the technician | [Automatic Suggestion Setup](configuration/automatic-suggestion-setup.md) |
 | Allow unavailabilities and set the number of past days | [Unavailability Days Setup](configuration/unavailability-days-setup.md) |
 | Group the unavailability types | [Unavailability Groups Setup](configuration/unavailability-groups-setup.md) |

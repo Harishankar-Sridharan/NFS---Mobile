@@ -81,6 +81,10 @@ Under **Action required**, choose how to create the intervention:
 <figure><img src="../../.gitbook/assets/nfs-mobile-instant-created.png" alt="New intervention in the calendar" width="300"><figcaption><p>New intervention in the calendar</p></figcaption></figure>
 
 {% hint style="info" %}
+The intervention that you create with **Intervene now** takes the date of the app and the current time. Its duration is the default duration of the group and type that you choose, and you can change it. In the back office its status is **Happened**, and in the app it is **Started**. To see it in your agenda, your administrator must add **Happened** to the status filter of the planning export.
+{% endhint %}
+
+{% hint style="info" %}
 For a customer that does not exist yet, create a lead first, then create the intervention. The menu of a lead also has **New intervention**.
 {% endhint %}
 

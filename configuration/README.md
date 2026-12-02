@@ -38,6 +38,7 @@ This section covers:
 | [Scan Task Setup](scan-task-setup.md) | Create scan tasks, including tasks whose code is recorded by the first scan. |
 | [Intervention Scan Code Setup](intervention-scan-code-setup.md) | Give an appointment a code that users can scan. |
 | [Swap Setup](swap-interventions-setup.md) | Allow users to swap two interventions. |
+| [Move Intervention Setup](move-intervention-setup.md) | Allow users to move an intervention and see the reasons of a refusal. |
 | [Automatic Suggestion Setup](automatic-suggestion-setup.md) | Turn on the suggestion of the next intervention near the technician. |
 | [App Logs Setup](app-logs-setup.md) | Find the app logs that users send. |
 | [Task Comment Setup](task-comment-setup.md) | Choose where the reason of a manual scan is saved. |

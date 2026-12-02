@@ -90,6 +90,10 @@ Accept an intervention to confirm that you will carry it out. A new intervention
 
 You can swap two interventions of your agenda. See [Swap Two Interventions](swap-interventions.md).
 
+## Move an intervention
+
+You can move an intervention to another date and time. See [Move an Intervention](move-an-intervention.md).
+
 ## View your interventions on the map
 
 When several interventions are close together, the map groups them in a numbered circle. See [Clustered Markers on the Maps](map-clustering.md).
