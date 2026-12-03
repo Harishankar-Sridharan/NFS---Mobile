@@ -46,6 +46,26 @@ The logical field must be declared in the detail set so that the app knows that 
 
 Every item then needs a serial number, including the items that the technician adds from the catalogue.
 
+## Make the scan mandatory for the items that the technician adds
+
+The items that the technician adds from the catalogue are called unplanned items. They follow the logical field of their product. You set it in the product record, with a preference.
+
+1. In the **Administration** module, open **Collection of rights**, then **Administration**. In **Product**, turn on **admin view product preference** and **admin update product preferences**.
+2. Open **Customization**, then **Application settings**. Under **Administration**, select **product preferences**. In **logical product**, enter the number of the logical field, for example **3**. It is the same number that the **mandatory scan** is mapped to in the detail set.
+3. In **product data items**, define the field **logical3**: its label, for example **additional field.logical3**, and its type **check boxes**.
+4. Log out and log in again in the back office.
+5. In the **Administration** module, open **Product**, then a product, for example **Volvo**. The **Preferences** tab is displayed.
+6. Tick **logical3** for each product whose serial number must be scanned. Leave it unticked for the others.
+7. In NFS Mobile, log out and log in again.
+
+The app marks the serial number of a ticked product as mandatory, even when the technician adds it. A product that is not ticked is not mandatory. See [Scan the Mandatory Serial Numbers](../intervention/mandatory-serial-number.md).
+
+When none of this is configured, the app keeps its former behavior.
+
+## Set a condition for the planned items
+
+For the items that the planner orders in NFS, the rule can depend on a condition. See [Pre-ending Validation Condition Setup](pre-ending-validation-setup.md).
+
 ## Check the result in the app
 
 1. In NFS Mobile, log out and log in again. The app loads the new settings at login.
@@ -61,6 +81,7 @@ A change of the detail set applies to every user of the app. Test it first on a 
 
 ## Related topics
 
+* [Pre-ending Validation Condition Setup](pre-ending-validation-setup.md)
 * [Scan the Mandatory Serial Numbers](../intervention/mandatory-serial-number.md)
 * [Serial Number Setup](serial-number-setup.md)
 * [Extra Item Fields Setup](extra-item-fields-setup.md)

@@ -44,6 +44,8 @@ This section covers:
 | [Task Comment Setup](task-comment-setup.md) | Choose where the reason of a manual scan is saved. |
 | [Button Labels Setup](button-labels-setup.md) | Rename the buttons of an intervention. |
 | [Mission Travel Setup](mission-travel-setup.md) | Let field users record their travel. |
+| [AI Photo Verification Setup](ai-photo-verification-setup.md) | Offer or require the AI photo verification before an intervention is completed. |
+| [Pre-ending Validation Condition Setup](pre-ending-validation-setup.md) | Write the condition that decides whether an intervention can be completed. |
 | [Hotel Nights Setup](hotel-nights-setup.md) | Assign a hotel to a technician and show the rests. |
 | [Agenda Handling Setup](agenda-handling-setup.md) | Choose which extra fields appear on the agenda. |
 | [Unavailability Groups Setup](unavailability-groups-setup.md) | Group the unavailability types so that users pick a group first. |

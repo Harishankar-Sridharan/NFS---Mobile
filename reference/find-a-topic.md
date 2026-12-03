@@ -8,7 +8,7 @@ description: "Browse every topic of the guide in alphabetical order."
 
 This page lists all the topics of the guide, with the section where each one is and a short description. Select a letter to jump to it, then select a topic to open it.
 
-[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w)
 
 ## A
 
@@ -26,6 +26,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | [Add Photos to a Site](../customer-directory/add-photos-to-a-site.md) | Customer Directory | Take a photo or select an image to illustrate a site. |
 | [Agenda Handling Setup](../configuration/agenda-handling-setup.md) | Mobile Configuration | Choose which extra fields of an appointment appear on the interventions of the agenda. |
 | [Agenda Position and Saved Day](../main-actions/calendar-agenda-position.md) | Main Actions | See the current time at once in your agenda, and return to the day that you were viewing. |
+| [AI Photo Verification Setup](../configuration/ai-photo-verification-setup.md) | Mobile Configuration | Offer or require the AI photo verification before an intervention is completed, and set the number of attempts. |
 | [App at a Glance](../app-at-a-glance.md) | Getting started | Find your way around NFS Mobile: the navigation bar, the menu, the shortcuts and the statuses. |
 | [App Launch](../README.md) | Getting started | Start the NFS Mobile app and sign in to your account. |
 | [App Logs Setup](../configuration/app-logs-setup.md) | Mobile Configuration | Find the app logs that users send, and read their header and their lines. |
@@ -56,6 +57,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | [Complete the Mandatory Survey Reports](../intervention/mandatory-survey-reports.md) | Intervention | Fill in the survey reports that your company requires before you can finish an intervention. |
 | [Correct Your Text with AI](../intervention/correct-your-text-with-ai.md) | Intervention | Correct and improve the text of a field with the AI text correction button, in tasks, remarks and reports. |
 | [Coworkers](../menu/coworkers/README.md) | Menu | See where your coworkers are, and control whether your own position is shared. |
+| [Create a Lead and an Instant Intervention](../intervention/create-an-intervention/new-lead-and-instant-intervention.md) | Intervention | Create a lead and, right after, an intervention that starts immediately, without going back to the list. |
 | [Create an Intervention](../intervention/create-an-intervention/README.md) | Intervention | Create a new intervention on the spot, from the Intervention page. |
 | [Create an Intervention for a Site](../customer-directory/create-an-intervention-for-a-site.md) | Customer Directory | Create a new intervention for the site that you are viewing. |
 | [Create an Intervention from the Calendar](../intervention/create-an-intervention/from-the-calendar.md) | Intervention | Create an intervention from the calendar, from the intervention menu or from a customer, and choose a nearby site or a lead. |
@@ -145,6 +147,12 @@ This page lists all the topics of the guide, with the section where each one is 
 | [Move an Intervention](../main-actions/move-an-intervention.md) | Main Actions | Move an intervention to another date and time, and force it or ignore it when it is refused. |
 | [Move Intervention Setup](../configuration/move-intervention-setup.md) | Mobile Configuration | Allow field users to move an intervention and show the reasons when a move is refused. |
 
+## N
+
+| Topic | Section | What it covers |
+| ----- | ------- | -------------- |
+| [New Dashboard (Version 2)](../main-actions/dashboard-version-2.md) | Main Actions | See what changed on the new dashboard: the progress details, the next intervention card and the day buttons. |
+
 ## O
 
 | Topic | Section | What it covers |
@@ -156,6 +164,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | Topic | Section | What it covers |
 | ----- | ------- | -------------- |
 | [Planning and Unavailability Settings](../configuration/planning-and-unavailability-settings.md) | Mobile Configuration | Set the hotel nights and the unavailabilities of the agenda. |
+| [Pre-ending Validation Condition Setup](../configuration/pre-ending-validation-setup.md) | Mobile Configuration | Write the condition that decides whether an intervention can be completed, for example when a scan is mandatory for the planned items. |
 | [Price Calculation Setup](../configuration/price-calculation-setup.md) | Mobile Configuration | Set the products and prices used by the Items page of an intervention. |
 | [Privacy Mode](../menu/coworkers/privacy-mode.md) | Menu | Stop sharing your position, and hide the positions of your coworkers. |
 
@@ -228,6 +237,7 @@ This page lists all the topics of the guide, with the section where each one is 
 
 | Topic | Section | What it covers |
 | ----- | ------- | -------------- |
+| [Verify Your Work with AI Photo Verification](../intervention/ai-photo-verification.md) | Intervention | Check your work with an AI photo verification before you finish an intervention, and know what to do when the photo is rejected. |
 | [View a Site](../customer-directory/view-a-site.md) | Customer Directory | Read the details of a customer site. |
 | [View and Edit the Extra Fields of an Item](../intervention/edit-extra-item-fields.md) | Intervention | See and update the additional information that your company adds to an item, such as a link, a checkbox, a number or a date. |
 | [View the Details of an Item](../intervention/view-item-details.md) | Intervention | Open the product sheet of an item to check its stock, its references and its price. |

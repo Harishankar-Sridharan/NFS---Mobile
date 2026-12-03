@@ -13,6 +13,7 @@ This section covers:
 | Topic | Description |
 | ----- | ----------- |
 | [Dashboard](main-actions.md) | See your day at a glance, search for an intervention and list the interventions in progress. |
+| [New Dashboard (Version 2)](dashboard-version-2.md) | See what changed on the new dashboard: the day buttons and the next intervention card. |
 | [View Your Ongoing Interventions](view-ongoing-interventions.md) | List all the interventions that you have started and open one. |
 | [Calendar](calendar.md) | See your interventions by day, open an intervention and view your visits on a map. |
 | [Agenda Position and Saved Day](calendar-agenda-position.md) | Center the agenda on the current time and return to the day you were viewing. |

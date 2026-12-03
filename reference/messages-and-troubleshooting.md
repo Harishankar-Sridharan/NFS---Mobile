@@ -55,6 +55,9 @@ The app displays messages when a step is blocked, when it is working, and when t
 | **Request failed** | The app could not send the file, or a refresh found nothing new. | Try again later. See [Send Your Location Logs](../main-actions/send-location-logs.md) and [Restart an Abandoned Intervention](../intervention/restart-an-abandoned-intervention.md). |
 | **Intervention swap in progress – Please wait** | The app is waiting for the answer of the back office about a swap. | Wait. See [Swap Two Interventions](../main-actions/swap-interventions.md). |
 | **Intervention move in progress – Please wait** | The app is waiting for the answer of the back office about a move. | Wait. See [Move an Intervention](../main-actions/move-an-intervention.md). |
+| **Connection lost** with **Retry** | The photo of the AI verification could not reach the service. | Tap **Retry** when your device is online. See [Verify Your Work with AI Photo Verification](../intervention/ai-photo-verification.md). |
+| **Validation interrupted** | You closed the app during the AI photo analysis. | Tap **Resume verification**, then **Retry**. See [Verify Your Work with AI Photo Verification](../intervention/ai-photo-verification.md). |
+| **Photo rejected** with attempts left | The AI service does not accept your closing photo. | Tap **Retake a photo**. See [Verify Your Work with AI Photo Verification](../intervention/ai-photo-verification.md). |
 | **Sending data in progress – Please wait** | The app is sending your data. | Wait. Do not close the app. See [Finish an Intervention](../intervention/finish-an-intervention.md). |
 
 ## Messages about a search

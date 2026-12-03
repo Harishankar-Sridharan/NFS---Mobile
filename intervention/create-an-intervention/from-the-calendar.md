@@ -85,7 +85,7 @@ The intervention that you create with **Intervene now** takes the date of the ap
 {% endhint %}
 
 {% hint style="info" %}
-For a customer that does not exist yet, create a lead first, then create the intervention. The menu of a lead also has **New intervention**.
+For a customer that does not exist yet, create a lead first, then create the intervention. The menu of a lead also has **New intervention**. You can also create the lead and the intervention in one chain. See [Create a Lead and an Instant Intervention](new-lead-and-instant-intervention.md).
 {% endhint %}
 
 <!-- REVIEW: confirm the difference between Choose an available slot and Request a slot, whether Intervene now is available for a lead, and the exact text of the message when no site is near ("No nearby sites found"). The team asked to create an intervention directly after creating a lead, without going back to the list. -->

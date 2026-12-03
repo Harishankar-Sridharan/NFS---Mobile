@@ -57,6 +57,24 @@ If several items are missing, the message lists them all.
 
 An item that you add from the catalogue follows the rule of the setting for the serial number field. If its serial number field is mandatory, the app also asks for it.
 
+The rule also follows the product. A product that your administrator marked as mandatory shows the red asterisk, even when you add it yourself. A product that is not marked shows no asterisk.
+
+<figure><img src="../.gitbook/assets/nfs-mobile-unplannedscan-details.png" alt="Mandatory serial number on an item that you added" width="300"><figcaption><p>Serial number of an item that you added: mandatory</p></figcaption></figure>
+
+If you try to finish without it, the message **Items – Please fill in all required fields for the items used** names the product, for example **VOLVO**.
+
+<figure><img src="../.gitbook/assets/nfs-mobile-unplannedscan-alert.png" alt="Message that names the product" width="300"><figcaption><p>Message that names the product</p></figcaption></figure>
+
+## Items that the planner ordered
+
+For an item that was planned, your administrator can add a condition, for example a quantity of more than 3. The scan is mandatory only while the condition is true. When you change the quantity of an item, the scan can become mandatory or optional.
+
+<figure><img src="../.gitbook/assets/nfs-mobile-plannedscan-items.png" alt="Items of an intervention" width="300"><figcaption><p>Items of an intervention</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/nfs-mobile-plannedscan-details.png" alt="Details of an item with its quantity" width="300"><figcaption><p>Quantity of an item</p></figcaption></figure>
+
+If nothing is set for the condition, the app keeps its former behavior. See [Pre-ending Validation Condition Setup](../configuration/pre-ending-validation-setup.md).
+
 <figure><img src="../.gitbook/assets/nfs-mobile-mscan-added-item.png" alt="Item added from the catalogue" width="300"><figcaption><p>Item added from the catalogue</p></figcaption></figure>
 
 If another mandatory field of an item that you used is empty, the message **Items – Please fill in all required fields for the items used** is displayed. See [Mandatory Fields and Drop-Down Lists on Items](mandatory-and-list-item-fields.md).
@@ -75,4 +93,5 @@ The check is for the items that you used. An item with a quantity of **0** is no
 * [Mandatory Fields and Drop-Down Lists on Items](mandatory-and-list-item-fields.md)
 * [Accept Only Valid Scan Codes](valid-scan-codes.md)
 * [Mandatory Serial Number Setup](../configuration/mandatory-serial-number-setup.md)
+* [Pre-ending Validation Condition Setup](../configuration/pre-ending-validation-setup.md)
 * [Finish an Intervention](finish-an-intervention.md)

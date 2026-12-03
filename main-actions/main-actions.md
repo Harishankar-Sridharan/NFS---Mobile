@@ -4,6 +4,8 @@ description: "See your day at a glance and reach your interventions quickly."
 
 # Dashboard
 
+The dashboard has a new look. See [New Dashboard (Version 2)](dashboard-version-2.md).
+
 ## Overview
 
 The dashboard is the home page of NFS Mobile. It opens after you log in. It shows your planned interventions and the progress of the day, and gives you shortcuts to search for an intervention or to list the interventions in progress.

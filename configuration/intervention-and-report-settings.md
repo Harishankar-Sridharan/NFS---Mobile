@@ -19,6 +19,8 @@ These topics describe the settings that decide what a field user must do to fini
 | [Task Comment Setup](task-comment-setup.md) | Choose whether the reason of a manual scan replaces the comment of a task or is saved in a separate field. |
 | [Button Labels Setup](button-labels-setup.md) | Rename the buttons of an intervention, in English, French and Italian. |
 | [Mission Travel Setup](mission-travel-setup.md) | Turn on the recording of the travel to an intervention. |
+| [AI Photo Verification Setup](ai-photo-verification-setup.md) | Offer or require the AI photo verification before an intervention is completed. |
+| [Pre-ending Validation Condition Setup](pre-ending-validation-setup.md) | Write the condition that decides whether an intervention can be completed. |
 | [Scan Task Setup](scan-task-setup.md) | Create tasks that are completed by scanning a code, and tasks whose code is recorded by the first scan. |
 | [Intervention Scan Code Setup](intervention-scan-code-setup.md) | Give an appointment a code that users can scan to open it in NFS Mobile. |
 

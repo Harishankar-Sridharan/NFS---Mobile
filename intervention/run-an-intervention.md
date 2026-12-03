@@ -18,6 +18,7 @@ These topics follow the life of an intervention in the app. You start it, comple
 | [Edit, Reset or Delete a Task](edit-reset-or-delete-a-task.md) | Write or change the comment of a task, mark it as completed, reset it, or delete it from the Tasks page. |
 | [Scan a Task Code](scan-a-task-code.md) | Complete a task by scanning its code, including a task whose code is recorded when you scan it. |
 | [Finish an Intervention](finish-an-intervention.md) | Finish the intervention and send your data to NFS. |
+| [Verify Your Work with AI Photo Verification](ai-photo-verification.md) | Check your work with an AI photo verification before you finish. |
 | [Cancel an Intervention](cancel-an-intervention.md) | Cancel an intervention that you have started and return it to the accepted state. |
 | [Abandon an Intervention](abandon-an-intervention.md) | Abandon an intervention that you cannot carry out. |
 | [Restart an Abandoned Intervention](restart-an-abandoned-intervention.md) | Start again an intervention that was abandoned. |

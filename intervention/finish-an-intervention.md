@@ -4,6 +4,8 @@ description: "Finish the intervention and send your data to NFS."
 
 # Finish an Intervention
 
+If your company uses the AI photo verification, see [Verify Your Work with AI Photo Verification](ai-photo-verification.md).
+
 ## Overview
 
 When your work is done, finish the intervention. NFS Mobile sends your report, photos and remarks, and the status of the intervention changes to **Completed**.

@@ -16,6 +16,7 @@ This section covers:
 | [Choose the Site](choose-the-site.md) | Change the site of the new intervention. |
 | [Intervene Now](intervene-now.md) | Fill in the intervention and start it immediately. |
 | [Request a Slot](request-a-slot.md) | Ask the system to find the best slot for a new intervention. |
+| [Create a Lead and an Instant Intervention](new-lead-and-instant-intervention.md) | Create a lead and, right after, an intervention that starts immediately. |
 
 ## Open the Create an intervention page
 

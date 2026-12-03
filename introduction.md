@@ -66,6 +66,7 @@ See also [Main Actions](main-actions/README.md).
 | I want to... | Go to |
 | ------------ | ----- |
 | See my day at a glance | [Dashboard](main-actions/main-actions.md) |
+| See what changed on the new dashboard | [New Dashboard (Version 2)](main-actions/dashboard-version-2.md) |
 | See the interventions that I have started | [View Your Ongoing Interventions](main-actions/view-ongoing-interventions.md) |
 | See my agenda and my map | [Calendar](main-actions/calendar.md) |
 | Return to the day that I was viewing | [Agenda Position and Saved Day](main-actions/calendar-agenda-position.md) |
@@ -107,11 +108,13 @@ See also [Intervention](intervention/README.md) and [Run an Intervention](interv
 | Change the comment of a task, reset it or delete it | [Edit, Reset or Delete a Task](intervention/edit-reset-or-delete-a-task.md) |
 | Create a task, or give the reason of a manual scan | [Keep the Task Comment When You Scan by Hand](intervention/task-comment-and-manual-scan.md) |
 | Finish an intervention | [Finish an Intervention](intervention/finish-an-intervention.md) |
+| Check my work with a photo before I finish | [Verify Your Work with AI Photo Verification](intervention/ai-photo-verification.md) |
 | Cancel an intervention that I started | [Cancel an Intervention](intervention/cancel-an-intervention.md) |
 | Abandon an intervention that I cannot carry out | [Abandon an Intervention](intervention/abandon-an-intervention.md) |
 | Start an abandoned intervention again | [Restart an Abandoned Intervention](intervention/restart-an-abandoned-intervention.md) |
 | Read the buttons with my company's labels | [Customized Appointment Button Labels](intervention/customized-button-labels.md) |
 | Create an intervention on the spot | [Create an Intervention](intervention/create-an-intervention/README.md), with [Choose the Site](intervention/create-an-intervention/choose-the-site.md), [Intervene Now](intervention/create-an-intervention/intervene-now.md) and [Request a Slot](intervention/create-an-intervention/request-a-slot.md) |
+| Create a lead and an intervention in one chain | [Create a Lead and an Instant Intervention](intervention/create-an-intervention/new-lead-and-instant-intervention.md) |
 | Create an intervention from my calendar, for a nearby site or a lead | [Create an Intervention from the Calendar](intervention/create-an-intervention/from-the-calendar.md) |
 | Move an intervention to another date | [Reschedule an Intervention](intervention/reschedule-an-intervention.md) |
 
@@ -203,10 +206,12 @@ See also [Mobile Configuration](configuration/README.md).
 | Choose where the reason of a manual scan is saved | [Task Comment Setup](configuration/task-comment-setup.md) |
 | Rename the buttons of an intervention | [Button Labels Setup](configuration/button-labels-setup.md) |
 | Let users record their travel to an intervention | [Mission Travel Setup](configuration/mission-travel-setup.md) |
+| Offer or require the AI photo verification | [AI Photo Verification Setup](configuration/ai-photo-verification-setup.md) |
 | Give an appointment a code that users can scan | [Intervention Scan Code Setup](configuration/intervention-scan-code-setup.md) |
 | Set the products and the price calculation | [Price Calculation Setup](configuration/price-calculation-setup.md), in [Item and Price Settings](configuration/item-and-price-settings.md) |
 | Choose where the serial number is stored | [Serial Number Setup](configuration/serial-number-setup.md) |
 | Make the serial number of items mandatory | [Mandatory Serial Number Setup](configuration/mandatory-serial-number-setup.md) |
+| Make the scan depend on a condition, such as the quantity | [Pre-ending Validation Condition Setup](configuration/pre-ending-validation-setup.md) |
 | Limit the codes that a scan accepts | [Scan Code Rules Setup](configuration/scan-code-rules-setup.md) |
 | Add extra fields to the items | [Extra Item Fields Setup](configuration/extra-item-fields-setup.md) |
 | Choose which extra fields appear on the agenda | [Agenda Handling Setup](configuration/agenda-handling-setup.md), in [Planning and Unavailability Settings](configuration/planning-and-unavailability-settings.md) |

@@ -32,6 +32,7 @@ This section covers:
 | [Add Photos and Remarks](photos-and-remarks.md) | Add photos and remarks to the intervention. |
 | [Draw on a Photo](draw-on-a-photo.md) | Draw, write or add shapes on a photo. |
 | [Finish an Intervention](finish-an-intervention.md) | Finish the intervention and send your data. |
+| [Verify Your Work with AI Photo Verification](ai-photo-verification.md) | Check your work with a photo before you finish, and handle a rejection. |
 | [Cancel an Intervention](cancel-an-intervention.md) | Cancel an intervention in progress and return it to the accepted state. |
 | [Abandon an Intervention](abandon-an-intervention.md) | Abandon an accepted intervention that you cannot carry out. |
 | [Restart an Abandoned Intervention](restart-an-abandoned-intervention.md) | Start again an intervention that was abandoned. |
