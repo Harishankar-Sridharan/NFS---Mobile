@@ -26,6 +26,7 @@ This section covers:
 | [Move an Intervention](move-an-intervention.md) | Move an intervention to another date and time, and force it or ignore it when it is refused. |
 | [Get Suggested Interventions Near You](suggested-interventions.md) | Get a message that suggests the next intervention when you are near its address. |
 | [Open NFS Mobile with a Link](deep-links.md) | Open an intervention, a customer or another screen directly from a link. |
+| [View the History of Interventions](view-history.md) | Search past interventions, open their details and reports, and see them in read-only mode. |
 | [Send the App Logs](send-app-logs.md) | Send the log file of the app to the back office. |
 | [Grouped Interventions](grouped-interventions.md) | Recognize grouped interventions and sign once for the group. |
 | [Hotel Nights in the Calendar](calendar-hotel-nights.md) | See your hotel nights apart from the rest periods. |

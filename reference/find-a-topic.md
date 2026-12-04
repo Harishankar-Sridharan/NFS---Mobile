@@ -105,6 +105,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | ----- | ------- | -------------- |
 | [Hotel Nights in the Calendar](../main-actions/calendar-hotel-nights.md) | Main Actions | See the nights that you spend away from home, separately from your rest periods. |
 | [Hotel Nights Setup](../configuration/hotel-nights-setup.md) | Mobile Configuration | Assign a hotel to a technician for a period, and choose whether the app shows the rest periods and hotel nights. |
+| [History Setup](../configuration/history-setup.md) | Mobile Configuration | Turn on the history of interventions, and set the maximum results and the past days. |
 
 ## I
 
@@ -243,6 +244,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | [View and Edit the Extra Fields of an Item](../intervention/edit-extra-item-fields.md) | Intervention | See and update the additional information that your company adds to an item, such as a link, a checkbox, a number or a date. |
 | [View the Details of an Item](../intervention/view-item-details.md) | Intervention | Open the product sheet of an item to check its stock, its references and its price. |
 | [View the Documents of an Intervention](../intervention/documents.md) | Intervention | Open the files and the reports linked to an intervention, and refresh the list. |
+| [View the History of Interventions](../main-actions/view-history.md) | Main Actions | Search past interventions, open their details and reports, and see them in read-only mode. |
 | [View Your Coworkers](../menu/coworkers/view-your-coworkers.md) | Menu | Open the map of your coworkers and read their cards. |
 | [View Your Ongoing Interventions](../main-actions/view-ongoing-interventions.md) | Main Actions | List all the interventions that you have started, from the dashboard. |
 | [View Your Working Days](../menu/working-hours/view-your-working-days.md) | Menu | See your working hours for the next 15 days. |

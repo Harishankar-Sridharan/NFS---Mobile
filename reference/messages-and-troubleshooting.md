@@ -28,6 +28,8 @@ The app displays messages when a step is blocked, when it is working, and when t
 | **Impossible to swap** with **Force** and **Ignore** | The swap breaks a constraint. The page lists the reasons. | Read the reasons, then tap **Force** or **Ignore**. See [Swap Two Interventions](../main-actions/swap-interventions.md). |
 | **Impossible to move** with **Find available slots** | The back office finds no slot at the date and time that you chose. | Tap **Find available slots**, or **Close**. See [Move an Intervention](../main-actions/move-an-intervention.md). |
 | **Movement not accepted** with **Force** and **Ignore** | The move breaks a constraint. The page lists the reasons. | Read the reasons, then tap **Force** or **Ignore**. See [Move an Intervention](../main-actions/move-an-intervention.md). |
+| **No intervention found** | No past intervention matches the search. | Change the search or the filters, or tap **Reset filters**. See [View the History of Interventions](../main-actions/view-history.md). |
+| **No other intervention found for this customer** | The customer has no other past intervention in the period. | Change the period or the status. See [View the History of Interventions](../main-actions/view-history.md). |
 | **Why are you manually scanning this optic code ?** | A scan task is completed by hand. | Choose a reason. See [Keep the Task Comment When You Scan by Hand](../intervention/task-comment-and-manual-scan.md). |
 
 ## Messages about a file or a photo

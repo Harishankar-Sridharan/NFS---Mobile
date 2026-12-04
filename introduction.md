@@ -82,6 +82,7 @@ See also [Main Actions](main-actions/README.md).
 | Move an intervention to another date and time | [Move an Intervention](main-actions/move-an-intervention.md) |
 | Get the next intervention suggested when I am near it | [Get Suggested Interventions Near You](main-actions/suggested-interventions.md) |
 | Open an intervention or a customer from a link | [Open NFS Mobile with a Link](main-actions/deep-links.md) |
+| Look up past interventions, their reports and details | [View the History of Interventions](main-actions/view-history.md) |
 | Call the contact or get directions in one move | [Quick Actions on an Intervention](main-actions/long-press-an-intervention.md) |
 
 ### Work with my customers
@@ -219,6 +220,7 @@ See also [Mobile Configuration](configuration/README.md).
 | Assign a hotel and show the rests | [Hotel Nights Setup](configuration/hotel-nights-setup.md), in [Planning and Unavailability Settings](configuration/planning-and-unavailability-settings.md) |
 | Allow users to swap two interventions | [Swap Setup](configuration/swap-interventions-setup.md) |
 | Allow users to move an intervention and force a refused move | [Move Intervention Setup](configuration/move-intervention-setup.md), in [Planning and Unavailability Settings](configuration/planning-and-unavailability-settings.md) |
+| Turn on the history of interventions and set how far back users can search | [History Setup](configuration/history-setup.md) |
 | Let the app suggest the next intervention near the technician | [Automatic Suggestion Setup](configuration/automatic-suggestion-setup.md) |
 | Allow unavailabilities and set the number of past days | [Unavailability Days Setup](configuration/unavailability-days-setup.md) |
 | Group the unavailability types | [Unavailability Groups Setup](configuration/unavailability-groups-setup.md) |

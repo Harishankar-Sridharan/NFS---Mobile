@@ -14,6 +14,7 @@ These topics describe the settings that change what the agenda shows and what a 
 | ----- | ----------- |
 | [Swap Setup](swap-interventions-setup.md) | Allow field users to swap two interventions of their agenda. |
 | [Move Intervention Setup](move-intervention-setup.md) | Allow field users to move an intervention and show the reasons when a move is refused. |
+| [History Setup](history-setup.md) | Turn on the history of interventions, and set the maximum results and the past days. |
 | [Automatic Suggestion Setup](automatic-suggestion-setup.md) | Turn on the geofencing that lets the app suggest the next intervention near the technician. |
 | [Hotel Nights Setup](hotel-nights-setup.md) | Assign a hotel to a technician for a period, and choose whether the app shows the rest periods and hotel nights. |
 | [Agenda Handling Setup](agenda-handling-setup.md) | Choose which extra fields of an appointment appear on the interventions of the agenda. |
