@@ -29,6 +29,7 @@
     * [Move an Intervention](main-actions/move-an-intervention.md)
   * [Quick Actions on an Intervention](main-actions/long-press-an-intervention.md)
   * [Get Suggested Interventions Near You](main-actions/suggested-interventions.md)
+  * [Open NFS Mobile with a Link](main-actions/deep-links.md)
   * [Settings](main-actions/settings.md)
   * [Change the Measurement Unit](main-actions/change-the-measurement-unit.md)
   * [Refresh Your Data](main-actions/refresh-your-data.md)

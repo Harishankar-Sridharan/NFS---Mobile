@@ -81,6 +81,7 @@ See also [Main Actions](main-actions/README.md).
 | Swap two interventions of my agenda | [Swap Two Interventions](main-actions/swap-interventions.md) |
 | Move an intervention to another date and time | [Move an Intervention](main-actions/move-an-intervention.md) |
 | Get the next intervention suggested when I am near it | [Get Suggested Interventions Near You](main-actions/suggested-interventions.md) |
+| Open an intervention or a customer from a link | [Open NFS Mobile with a Link](main-actions/deep-links.md) |
 | Call the contact or get directions in one move | [Quick Actions on an Intervention](main-actions/long-press-an-intervention.md) |
 
 ### Work with my customers

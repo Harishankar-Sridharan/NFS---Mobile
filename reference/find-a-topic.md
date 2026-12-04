@@ -158,6 +158,7 @@ This page lists all the topics of the guide, with the section where each one is 
 | Topic | Section | What it covers |
 | ----- | ------- | -------------- |
 | [Open an Intervention with a Scan](../main-actions/open-an-intervention-with-a-scan.md) | Main Actions | Scan a barcode or a QR code to open the intervention that it identifies. |
+| [Open NFS Mobile with a Link](../main-actions/deep-links.md) | Main Actions | Open an intervention, a customer, the coworkers or the planning directly from a link that starts with nfsmobile://. |
 
 ## P
 

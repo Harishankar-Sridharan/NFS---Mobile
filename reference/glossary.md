@@ -37,7 +37,9 @@ The words are in alphabetical order. Each definition has a link to the topic tha
 | **Customized button label** | The name that your company gives to a button of an intervention, such as **Confirm** in place of **Accept**. See [Customized Appointment Button Labels](../intervention/customized-button-labels.md). Administrators: see [Button Labels Setup](../configuration/button-labels-setup.md). |
 | **Dashboard** | The home page of the app, with your day at a glance. See [Dashboard](../main-actions/main-actions.md). |
 | **Declare** | To ask for an unavailability, for a day to come or for a day in the past. See [Declare an Unavailability](../menu/unavailabilities/declare-an-unavailability.md). |
-| **Decline to sign** | To refuse to sign and explain why. See [Decline to Sign](../intervention/sign-an-intervention/decline-to-sign.md). |
+| **Decline to sign** |
+| **Deep link** | A link that starts with nfsmobile:// and opens a given screen of the app, such as an intervention or a customer. See [Open NFS Mobile with a Link](../main-actions/deep-links.md). |
+ To refuse to sign and explain why. See [Decline to Sign](../intervention/sign-an-intervention/decline-to-sign.md). |
 | **Directions** | The route to a site, opened in your navigation app. See [Get Directions to a Site](../customer-directory/get-directions-to-a-site.md). |
 | **Documents of an intervention** | The files and the reports that are linked to an intervention. See [View the Documents of an Intervention](../intervention/documents.md) and [Scan a Document](../intervention/scan-a-document.md). |
 | **Drop-down list** | A field that offers a list of values to choose from. See [Mandatory Fields and Drop-Down Lists on Items](../intervention/mandatory-and-list-item-fields.md). |

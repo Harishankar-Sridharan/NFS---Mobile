@@ -25,6 +25,7 @@ This section covers:
 | [Swap Two Interventions](swap-interventions.md) | Exchange the time slots of two interventions of your agenda. |
 | [Move an Intervention](move-an-intervention.md) | Move an intervention to another date and time, and force it or ignore it when it is refused. |
 | [Get Suggested Interventions Near You](suggested-interventions.md) | Get a message that suggests the next intervention when you are near its address. |
+| [Open NFS Mobile with a Link](deep-links.md) | Open an intervention, a customer or another screen directly from a link. |
 | [Send the App Logs](send-app-logs.md) | Send the log file of the app to the back office. |
 | [Grouped Interventions](grouped-interventions.md) | Recognize grouped interventions and sign once for the group. |
 | [Hotel Nights in the Calendar](calendar-hotel-nights.md) | See your hotel nights apart from the rest periods. |
